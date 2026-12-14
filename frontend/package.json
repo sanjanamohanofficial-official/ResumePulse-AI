@@ -1,13 +1,17 @@
+
 {
   "name": "frontend",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://sanjanamohanofficial-official.github.io/ResumePulse-AI",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "jspdf": "^4.2.1",
@@ -18,6 +22,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "gh-pages": "^6.3.0",
     "oxlint": "^1.94.0",
     "vite": "^8.4.0"
   }
